@@ -1,8 +1,8 @@
 # What is the point of the Dockerfile?
 
-We are told that Docker provides prebuilt containers ready to go for your project. Thus far I havent managed to run more than a couple of containers without needing to custom-build them from scratch. The Dockerfile is the place to define how your container content interacts with the Docker world. Do I need to point out that it is not a viable build system? 
+We are told that Docker provides prebuilt containers ready to go for your project. Thus far I havent managed to run more than a couple of containers without needing to custom-build them from scratch. The Dockerfile is the place to define how your container content interacts with the Docker world. Is it worth pointing out that it is not a viable build system? 
 
-If you take the building process out of the Dockerfile to somewhere sensible where it belongs, in a script within the container being prepared, in a makefile, a rakefile, or into a proper package management system. What is left for the Dockerfile to do?
+If you take the building process out of the Dockerfile to somewhere sensible where it belongs, in a script within the container being prepared, in a makefile, a rakefile, or into a proper package management or configuration system. What is left for the Dockerfile to do?
 
 The Dockerfile defines how your container interacts with the Docker runtime, but when you actually run it using docker-compose, you again define how your container interacts with the Docker runtime. So as it turns out the Dockerfile is totally redundant. 
 
