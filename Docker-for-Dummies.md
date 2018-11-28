@@ -4,9 +4,9 @@ We are told that Docker provides prebuilt containers ready to go for your projec
 
 If you take the building process out of the Dockerfile to somewhere sensible where it belongs, in a script within the container being prepared, in a makefile, a rakefile, or into a proper package management or configuration system. What is left for the Dockerfile to do?
 
-The Dockerfile defines how your container interacts with the Docker runtime, but when you actually run it using docker-compose, you again define how your container interacts with the Docker runtime. So as it turns out the Dockerfile is totally redundant. 
+The Dockerfile defines how your container interacts with the Docker runtime, but when you actually run it using docker-compose, you again define how your container interacts with the Docker runtime. So as it turns out the Dockerfile is regretably redundant. 
 
-This would have been good for a dummy like me to know.
+Who would have thought it?
 
 # Knowledge Capture
 The good thing about existing Dockerfiles is that they capture the knowledge of how to get something running, given a clearly specified starting point. This is arguably their most useful purpose, allowing you to see how others have built things, so that you can build your own. You have to carefully assess others work for competance, security, production-readiness, but occasionally a genuine expert will divulge their production ready-secrets in their Dockerfile. This is also good for a dummy to know, except... its really hard work to get something working to the level of perfection that most of us aspire to.
