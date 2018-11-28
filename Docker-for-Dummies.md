@@ -9,7 +9,7 @@ The Dockerfile defines how your container interacts with the Docker runtime, but
 Who would have thought it?
 
 # Knowledge Capture
-The good thing about existing Dockerfiles is that they capture the knowledge of how to get something running, given a clearly specified starting point. This is arguably their most useful purpose, allowing you to see how others have built things, so that you can build your own. You have to carefully assess others work for competance, security, production-readiness, but occasionally a genuine expert will divulge their production ready-secrets in their Dockerfile. This is also good for a dummy to know, except... its really hard work to get something working to the level of perfection that most of us aspire to.
+The good thing about existing Dockerfiles is that they capture the knowledge of how to get something running, given a clearly specified starting point. This is arguably their most useful purpose, allowing you to see how others have built things, so that you can build your own. You have to carefully assess others work for competance, security, production-readiness, but occasionally a genuine expert will divulge their production ready-secrets in their Dockerfile. This is also good for a dummy to know, except... its really hard work to get something working to the level of perfection that most of us fail to aspire to and all of us need.
 
 As a means of documenting the delivery of a package of code into a working server, the Dockerfile has to be the most unreadable and least useful format that anyone could have devised. 
 
